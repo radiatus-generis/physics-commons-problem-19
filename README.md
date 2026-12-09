@@ -19,8 +19,9 @@ Verified with `python3 -I task_pkg/tasks/labs-bernasconi/tests/check.py submissi
 
 ## Tools Used
 
-- **Algebraic sequence generators**: Python sweepers ([algebraic_p19.py](algebraic_p19.py), [ils_legendre_p19.py](ils_legendre_p19.py), [push20_p19.py](push20_p19.py)) over cyclic Legendre sequences and Jacobi / modified-Jacobi sequences.
-- **C-accelerated search & verification kernels**: `gcc -O3 -march=native` shared libraries ([labs_tabu.c](labs_tabu.c), [seed_exp_tabu.c](seed_exp_tabu.c), [ils_tabu.c](ils_tabu.c), [push20_p19.c](push20_p19.c)) with 64-bit bit-packed `__builtin_popcountll` energy evaluation, `O(n)` incremental tabu search, and `int16_t` dot-product 2-opt descent.
-- **Official checker**: `task_pkg/tasks/labs-bernasconi/tests/check.py` (exact integer/rational verification).
+- **Agentic development & audit**: Google Antigravity (`agy`) CLI with Gemini models for solver iteration, packaging, and audit workflows.
+- **C-accelerated search & verification kernels**: GCC-compiled (`gcc -O3 -march=native`) shared libraries ([labs_tabu.c](labs_tabu.c), [seed_exp_tabu.c](seed_exp_tabu.c), [ils_tabu.c](ils_tabu.c), [push20_p19.c](push20_p19.c)) featuring 64-bit bit-packed `__builtin_popcountll` exact energy evaluation, `O(n)` incremental tabu search, and `int16_t` dot-product 2-opt descent.
+- **Algebraic sequence sweepers & orchestration**: Python 3 / NumPy ([algebraic_p19.py](algebraic_p19.py), [ils_legendre_p19.py](ils_legendre_p19.py), [push20_p19.py](push20_p19.py)) over cyclic Legendre sequences and Jacobi / modified-Jacobi sequences.
+- **Validation & repository tooling**: Official exact integer/rational checker `task_pkg/tasks/labs-bernasconi/tests/check.py` and GitHub CLI (`gh`).
 
 Contributor: Demetrio Belenky | Independent researcher | radiatus-generis | solver
