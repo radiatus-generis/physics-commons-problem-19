@@ -1,0 +1,7 @@
+*.log
+*.log.bak
+*.bak
+*.so
+__pycache__/
+task_pkg/
+p19_v1_backup/
