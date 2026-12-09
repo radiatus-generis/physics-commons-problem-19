@@ -12,7 +12,7 @@ Verified with `python3 -I task_pkg/tasks/labs-bernasconi/tests/check.py submissi
 
 | Length `N` | Energy `E` | Merit Factor `F` | Exact `F` | Score | Milestone | Source |
 |---:|---:|---:|:---|---:|:---:|:---|
-| 451 | 16301 | 6.2389 | `203401/32602` | 17.463039 | L0 | `Leg(p=431, z=1, s=101, wrap)` |
+| 451 | 16133 | 6.3039 | `203401/32266` | 17.679600 | L0 | `tabu-451 (short_N451_E16133.json)` |
 | 455 | 16439 | 6.2968 | `207025/32878` | 17.655879 | L0 | `Leg(p=431, z=1, s=102, wrap)` |
 | 493 | 18890 | 6.4333 | `243049/37780` | 18.110905 | L0 | `Leg(p=467, z=1, s=334, wrap)` |
 | 527 | 21919 | 6.3353 | `277729/43838` | 17.784494 | L0 | `Leg(p=491, z=1, s=350, wrap)` |
